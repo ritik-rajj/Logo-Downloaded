@@ -1,0 +1,13 @@
+{
+  "name": "logo-downloader",
+  "version": "1.0.0",
+  "description": "Batch download square PNG logos for any list of tools using logo.dev API",
+  "type": "module",
+  "scripts": {
+    "start": "node download-logos.mjs",
+    "large": "node download-logos.mjs --size=512"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.3"
+  }
+}
